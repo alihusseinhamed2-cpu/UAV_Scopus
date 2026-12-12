@@ -1,0 +1,12 @@
+,top5_features
+Normal,"udp.dstport, udp.srcport, frame.encap_type, eapol.keydes.replay_counter, frame.len"
+BruteForce,"udp.srcport, udp.dstport, radiotap.channel.flags.cck, frame.encap_type, frame.len"
+DDoS,"udp.dstport, udp.srcport, wlan.fcs.bad_checksum, frame.len, radiotap.channel.flags.cck"
+Deauthentication,"udp.dstport, udp.srcport, wlan_radio.data_rate, frame.len, radiotap.channel.flags.cck"
+DoS,"udp.dstport, udp.srcport, radiotap.channel.flags.cck, frame.len, wlan.fc.retry"
+EvilTwin,"udp.dstport, udp.srcport, wlan_radio.data_rate, radiotap.channel.flags.cck, wlan.fcs.bad_checksum"
+FakeLanding,"udp.dstport, udp.srcport, wlan_radio.data_rate, frame.encap_type, radiotap.channel.flags.cck"
+MITM,"udp.dstport, udp.srcport, radiotap.channel.flags.cck, wlan_radio.data_rate, frame.len"
+Reconnaissance,"udp.dstport, udp.srcport, arp, wlan.fc.retry, frame.encap_type"
+Replay,"udp.dstport, udp.srcport, radiotap.channel.flags.cck, wlan_radio.data_rate, radiotap.length"
+Scanning,"udp.dstport, udp.srcport, wlan_radio.data_rate, wlan.fcs.bad_checksum, radiotap.datarate"

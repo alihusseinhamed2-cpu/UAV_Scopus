@@ -1,0 +1,11 @@
+,top5_features
+Normal,"Drone_port, Duration, Srate, Var_Payload, Rate"
+DoS,"Srate, std_duration, Rate, Covariance, Var_Payload"
+IPSpoofing,"Rate, Srate, Drate, std_duration, Tot size"
+Injection,"Srate, Duration, Rate, Drate, Tot size"
+MITM,"Drone_port, Drate, Srate, Entropy, Rate"
+Manipulation,"Drate, Srate, Rate, std_duration, AVG"
+PasswordCracking,"Sequence number, std_duration, DS status, Protocol Type, IAT"
+Replay,"Rate, Srate, std_duration, Drate, Tot size"
+Unauth,"Duration, Rate, Srate, AVG, Tot size"
+Video,"Drone_port, Entropy, Drate, Srate, Duration"

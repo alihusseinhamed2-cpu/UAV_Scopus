@@ -1,0 +1,9 @@
+model,dataset,task,seed,group,n_params,train_time_s,val_f1_macro,val_accuracy,accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted,mcc,kappa,roc_auc,detection_rate,false_alarm_rate,best_params
+XGBoost (tuned),NIDDS-Case2-AP,binary,44.0,ML baseline,,23.34,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,"{'max_depth': 12, 'learning_rate': 0.2, 'subsample': 0.85, 'colsample_bytree': 0.8, 'min_child_weight': 1, 'reg_lambda': 0.5}"
+LightGBM (tuned),NIDDS-Case2-AP,binary,44.0,ML baseline,,42.5,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,"{'num_leaves': 31, 'learning_rate': 0.05, 'min_child_samples': 20, 'subsample': 0.7, 'colsample_bytree': 0.6, 'reg_lambda': 5.0, 'class_weight': None}"
+Abl: w/o CNN,NIDDS-Case2-AP,binary,44.0,Ablation,819266.0,36.56,1.0,1.0,0.9999862183020948,0.9999750012499375,0.9999904870624049,0.9999827437984462,0.9999862189911453,0.9999862183020948,0.999986218408809,0.999965488192433,0.9999654875969006,1.0,0.9999809741248098,0.0,
+Abl: w/o BiGRU,NIDDS-Case2-AP,binary,44.0,Ablation,914594.0,53.01,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,
+Abl: w/o MHSA,NIDDS-Case2-AP,binary,44.0,Ablation,823714.0,50.18,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,
+Abl: w/o attn-pooling,NIDDS-Case2-AP,binary,44.0,Ablation,939554.0,51.71,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,
+Abl: w/o wide branch,NIDDS-Case2-AP,binary,44.0,Ablation,410658.0,66.01,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,
+Abl: CE loss (no focal),NIDDS-Case2-AP,binary,44.0,Ablation,956194.0,55.88,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,

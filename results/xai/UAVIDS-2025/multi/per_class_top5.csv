@@ -1,0 +1,6 @@
+,top5_features
+Normal,"FlowDuration/s, SrcPort, DstPort, MeanDelay/s, RxPacketRate/s"
+Blackhole,"PacketDropRate, FlowDuration/s, SrcPort, MeanJitter/s, DstPort"
+Flooding,"TxPacketRate/s, TxByteRate/s, FlowDuration/s, MeanDelay/s, MeanJitter/s"
+Sybil,"TxByteRate/s, MeanDelay/s, TxPacketRate/s, PacketDropRate, AverageHopCount"
+Wormhole,"FlowDuration/s, PacketDropRate, MeanJitter/s, RxPacketRate/s, TxBytes"

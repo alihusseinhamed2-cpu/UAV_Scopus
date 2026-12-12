@@ -1,0 +1,13 @@
+,top5_features
+Normal,"udp.dstport, radiotap.channel.flags.cck, udp.length, udp.srcport, wlan_radio.signal_dbm"
+BruteForce,"udp.dstport, radiotap.channel.flags.cck, udp.length, radiotap.dbm_antsignal, wlan_radio.frequency"
+DDoS,"udp.dstport, radiotap.channel.flags.cck, frame.len, radiotap.dbm_antsignal, udp.length"
+Deauthentication,"udp.dstport, radiotap.channel.flags.cck, udp.length, frame.len, radiotap.rxflags"
+DoS,"udp.dstport, radiotap.channel.flags.cck, wlan.rsn.capabilities.mfpc, radiotap.datarate, frame.len"
+FakeLanding,"udp.dstport, udp.length, radiotap.channel.flags.cck, arp.proto.type, frame.len"
+ICMPFlooding,"udp.dstport, radiotap.rxflags, wlan.rsn.capabilities.mfpc, radiotap.channel.flags.cck, frame.len"
+Jamming,"udp.dstport, radiotap.channel.flags.cck, frame.len, udp.length, wlan.rsn.capabilities.mfpc"
+MITM,"udp.dstport, radiotap.channel.flags.cck, udp.length, arp.proto.type, radiotap.dbm_antsignal"
+Replay,"radiotap.rxflags, udp.dstport, wlan.rsn.capabilities.mfpc, radiotap.channel.flags.cck, udp.length"
+Scanning,"udp.dstport, radiotap.channel.flags.cck, frame.len, wlan.fcs.bad_checksum, wlan_radio.frequency"
+UDPFlooding,"udp.dstport, radiotap.rxflags, radiotap.channel.flags.cck, wlan.rsn.capabilities.mfpc, udp.length"

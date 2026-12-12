@@ -1,0 +1,9 @@
+,top5_features
+Normal,"dur, ackdat, tcprtt, synack, sbytes"
+Analysis+Exploits,"dur, dmean, dinpkt, ct_dst_sport_ltm, sbytes"
+Backdoor+Fuzzers,"dur, dmean, ct_dst_src_ltm, ct_dst_sport_ltm, ct_src_dport_ltm"
+DoS,"dur, dmean, dinpkt, ct_dst_src_ltm, sinpkt"
+Generic,"dur, sbytes, ct_dst_sport_ltm, sinpkt, dinpkt"
+Reconnaissance,"dur, dmean, sbytes, service=-, smean"
+Shellcode,"dur, dmean, service=-, sbytes, ct_dst_src_ltm"
+Worms,"ct_dst_src_ltm, sttl, dttl, ct_srv_dst, trans_depth"
